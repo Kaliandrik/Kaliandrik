@@ -1,7 +1,5 @@
-<h3 align="center">Kaliandrik Azevedo</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=420&lines=estudando+programa%C3%A7%C3%A3o;python+%C2%B7+automa%C3%A7%C3%A3o+%C2%B7+web;um+commit+por+vez." alt="typing" />
+  <img src="./banner.svg" width="100%" alt="Kaliandrik Azevedo" />
 </p>
 
 <p align="center">
