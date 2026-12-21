@@ -25,7 +25,6 @@ rect.k{fill:#161b22;animation:lit 8s infinite both}
 @keyframes ty{0%,18%{width:0}45%,85%{width:937px}95%,100%{width:0}}
 .cur{animation:bl 1s infinite steps(1)} .cw{opacity:0;animation:cw 8s infinite steps(1)} @keyframes cw{0%,45%{opacity:0}46%,85%{opacity:1}86%,100%{opacity:0}}
 @keyframes bl{0%{opacity:1}50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}rect.k{fill:#39d353}.typ{width:937px}}
 </style>
 <rect x=".5" y=".5" width="936" height="293" rx="10" fill="#0d1117" stroke="#30363d"/>
 <g transform="translate(22,22)">
