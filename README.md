@@ -1,16 +1,17 @@
-## Hi there 👋
+<h3 align="center">Kaliandrik Azevedo</h3>
 
-<!--
-**Kaliandrik/Kaliandrik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=420&lines=estudando+programa%C3%A7%C3%A3o;python+%C2%B7+automa%C3%A7%C3%A3o+%C2%B7+web;um+commit+por+vez." alt="typing" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=dark&perline=4" height="32" alt="stack" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kaliandrik/Kaliandrik/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kaliandrik/Kaliandrik/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Kaliandrik/Kaliandrik/output/github-snake-dark.svg" />
+</picture>
